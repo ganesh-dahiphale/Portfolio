@@ -1,16 +1,46 @@
-# React + Vite
+# Ganesh Dahiphale
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Machine Learning Engineer**  
+Mumbai, India | [ganeshdahiphale10@gmail.com](mailto:ganeshdahiphale10@gmail.com) | [GitHub](https://github.com/ganesh-dahiphale) | [Live Portfolio](https://ganesh-dahiphale.github.io/Portfolio)
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 👨‍💻 About Me
 
-## React Compiler
+I am a Computer Engineering student (2023–2027) with a deep passion for solving real-world engineering problems through code. My journey started with a curiosity for data and algorithms, which naturally led me to the world of **Artificial Intelligence and Machine Learning**.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+I am highly interested in building intelligent systems, training deep learning models, and optimizing data pipelines. I enjoy the challenge of taking complex datasets and turning them into scalable AI solutions. Currently, my focus is on deepfake detection and exploring advanced computer vision techniques.
 
-## Expanding the ESLint configuration
+## 🚀 Technical Arsenal
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Machine Learning & Data Science:** TensorFlow, PyTorch, Scikit-learn, Pandas, NumPy, OpenCV
+- **Programming Languages:** Python, C++, JavaScript, HTML/CSS
+- **Frameworks & Tools:** React, Node.js, Express, Flask, Django, Git, Bootstrap
+- **Core Concepts:** Computer Vision, Deep Learning, Data Structures & Algorithms, Object-Oriented Programming
+
+---
+
+## 🛠️ Featured Projects
+
+### [Deepfake Detection System](https://github.com/ganesh-dahiphale) *(Ongoing)*
+An ongoing machine learning project to detect manipulated videos. The system performs frame extraction and face-based analysis, with a strong focus on building efficient preprocessing pipelines and optimizing performance.
+- **Tech Stack:** Python, Machine Learning, Computer Vision
+
+### [Distributed System Implementation](https://github.com/ganesh-dahiphale)
+Built a distributed system prototype demonstrating inter-node communication. Implemented message passing and synchronization, focusing heavily on scalability, coordination, and fault tolerance across the network.
+- **Tech Stack:** C++, Networking, Distributed Architecture
+
+### [Mood Tunes – AI Playlist Generator](https://github.com/ganesh-dahiphale)
+A web application that detects user mood and suggests music accordingly. Utilizes an API-style architecture to interface with frontend clients and intelligently curate playlists.
+- **Tech Stack:** Python, Flask, PyMongo, REST API
+
+---
+
+## 📚 Education
+
+**Bachelor of Engineering in Computer Engineering**  
+*Expected Graduation: 2027*
+
+---
+
+*Note: The source code in this repository is the React + Tailwind CSS implementation of my personal developer portfolio.*
