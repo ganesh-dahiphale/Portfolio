@@ -1,7 +1,7 @@
 # Ganesh Dahiphale
 
 **Machine Learning Engineer**  
-Mumbai, India | [ganeshdahiphale10@gmail.com](mailto:ganeshdahiphale10@gmail.com) | [GitHub](https://github.com/ganesh-dahiphale) | [Live Portfolio](https://ganesh-dahiphale.github.io/Portfolio)
+Mumbai, India | [ganeshdahiphale10@gmail.com](mailto:ganeshdahiphale10@gmail.com) | [GitHub](https://github.com/ganesh-dahiphale) | [Live Portfolio](https://portfolio-ganesh-dahiphale.vercel.app/)
 
 ---
 
