@@ -12,7 +12,7 @@ const skillsData = [
   },
   {
     category: 'Frameworks & Tools',
-    skills: ['React', 'Node.js', 'Express', 'Flask', 'Django', 'Git', 'Bootstrap']
+    skills: ['React', 'Node.js', 'Express', 'Flask', 'Git', 'Bootstrap']
   },
   {
     category: 'Core Concepts',

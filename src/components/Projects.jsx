@@ -18,16 +18,16 @@ const projects = [
     featured: true,
   },
   {
-    title: 'Distributed System Implementation',
-    description: 'Built a distributed system prototype demonstrating inter-node communication. Implemented message passing and synchronization, focusing heavily on scalability, coordination, and fault tolerance across the network.',
-    tech: ['C++', 'Networking', 'Distributed Architecture'],
+    title: 'Mood Tunes – AI Playlist Generator',
+    description: 'A web application that detects user mood and suggests music accordingly. Utilizes an API-style architecture to interface with frontend clients and intelligently curate playlists.',
+    tech: ['Python', 'Flask', 'PyMongo', 'REST API'],
     github: 'https://github.com/ganesh-dahiphale',
     featured: true,
   },
   {
-    title: 'Mood Tunes – AI Playlist Generator',
-    description: 'A web application that detects user mood and suggests music accordingly. Utilizes an API-style architecture to interface with frontend clients and intelligently curate playlists.',
-    tech: ['Python', 'Flask', 'PyMongo', 'REST API'],
+    title: 'Distributed System Implementation',
+    description: 'Built a distributed system prototype demonstrating inter-node communication. Implemented message passing and synchronization, focusing heavily on scalability, coordination, and fault tolerance across the network.',
+    tech: ['C++', 'Networking', 'Distributed Architecture'],
     github: 'https://github.com/ganesh-dahiphale',
     featured: true,
   }
