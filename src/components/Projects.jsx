@@ -12,22 +12,22 @@ const GithubIcon = ({ size = 24, className = '' }) => (
 const projects = [
   {
     title: 'Deepfake Detection System',
-    description: 'An ongoing machine learning project to detect manipulated videos. The system performs frame extraction and face-based analysis, with a strong focus on building efficient preprocessing pipelines and optimizing performance.',
-    tech: ['Python', 'Machine Learning', 'Computer Vision'],
+    description: 'Developed an automated pipeline to detect video manipulation using frame extraction, facial landmarking, and deep learning, with high-throughput preprocessing workflows emphasizing reproducible ML operations.',
+    tech: ['Python', 'OpenCV', 'Deep Learning', 'Git'],
     github: 'https://github.com/ganesh-dahiphale',
     featured: true,
   },
   {
-    title: 'Mood Tunes – AI Playlist Generator',
-    description: 'A web application that detects user mood and suggests music accordingly. Utilizes an API-style architecture to interface with frontend clients and intelligently curate playlists.',
-    tech: ['Python', 'Flask', 'PyMongo', 'REST API'],
+    title: 'ClinRESET – Clinical Research Intelligence',
+    description: 'Engineered an AI clinical intelligence engine standardizing ambiguous medical acronyms using BioPortal ontologies, backed by sub-second asynchronous FastAPI REST APIs and an interactive dashboard with query history caching and automated terminology audits.',
+    tech: ['FastAPI', 'Python', 'React', 'NLP'],
     github: 'https://github.com/ganesh-dahiphale',
     featured: true,
   },
   {
-    title: 'Distributed System Implementation',
-    description: 'Built a distributed system prototype demonstrating inter-node communication. Implemented message passing and synchronization, focusing heavily on scalability, coordination, and fault tolerance across the network.',
-    tech: ['C++', 'Networking', 'Distributed Architecture'],
+    title: 'Mood Tunes – AI Mood-Based Playlist Generator',
+    description: 'Built a web application detecting user emotion from text and audio inputs to dynamically curate personalized music playlists, with Flask backend routing and MongoDB storage for persistence and structured API data handling.',
+    tech: ['Python', 'Flask', 'PyMongo', 'HTML/CSS', 'JavaScript'],
     github: 'https://github.com/ganesh-dahiphale',
     featured: true,
   }

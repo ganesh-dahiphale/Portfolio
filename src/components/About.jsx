@@ -28,13 +28,13 @@ const About = () => {
             className="text-slate-400 space-y-6 text-lg leading-relaxed"
           >
             <p>
-              Hello! I'm Ganesh, a Computer Engineering student (2023–2027) with a deep passion for solving real-world engineering problems through code. My journey started with a curiosity for data and algorithms, which naturally led me to the world of <span className="text-cyan-400 font-medium">Artificial Intelligence and Machine Learning</span>.
+              Hello! I'm Ganesh, an aspiring <span className="text-cyan-400 font-medium">DevOps and Cloud Engineer</span> pursuing a B.Tech in Computer Engineering at Vidyalankar Institute of Technology (VIT), Mumbai (2023–2027, CGPA: 8.3 till 5th sem), with a strong foundation in Python, Git, and modern web development workflows.
             </p>
             <p>
-              I am highly interested in building intelligent systems, training deep learning models, and optimizing data pipelines. I enjoy the challenge of taking complex datasets and turning them into scalable AI solutions. Currently, my focus is on deepfake detection and exploring advanced computer vision techniques.
+              I am experienced in architecting full-stack systems, building AI/ML inference pipelines, and engineering RESTful backend architectures with FastAPI and Flask. My focus is on automation, CI/CD, cloud infrastructure, containerization, and scalable deployment.
             </p>
             <p>
-              I'm a quick learner with a hands-on approach. When I'm not studying or training models, you'll likely find me participating in hackathons, tinkering with new ML frameworks, or reading up on the latest AI research.
+              Previously, I worked as a Web Development Intern at Autonova AI LLP (May 2026 – July 2026), contributing to the AI Creatives Portfolio and primary web platform with React, JavaScript, and HTML/CSS. I have also completed certifications in CDAC Cloud Computing, Mathematical Foundations of CS (CIS 1600), and TCSiON Career Edge.
             </p>
           </motion.div>
 
@@ -50,8 +50,8 @@ const About = () => {
                 <BrainCircuit size={24} />
               </div>
               <div>
-                <h3 className="text-white font-semibold text-xl mb-2">Machine Learning</h3>
-                <p className="text-slate-400 text-sm">Passionate about building predictive models, deep learning architectures, and intelligent algorithms.</p>
+                <h3 className="text-white font-semibold text-xl mb-2">AI/ML Inference Pipelines</h3>
+                <p className="text-slate-400 text-sm">Building reproducible ML workflows, video preprocessing pipelines, and NLP-driven intelligence engines.</p>
               </div>
             </div>
             
@@ -60,8 +60,8 @@ const About = () => {
                 <Database size={24} />
               </div>
               <div>
-                <h3 className="text-white font-semibold text-xl mb-2">Data Engineering</h3>
-                <p className="text-slate-400 text-sm">Strong foundation in processing large datasets and building robust data pipelines.</p>
+                <h3 className="text-white font-semibold text-xl mb-2">Cloud, DevOps & Databases</h3>
+                <p className="text-slate-400 text-sm">Focused on automation, CI/CD, Docker containerization, Linux, and persistence with PostgreSQL and MongoDB.</p>
               </div>
             </div>
 
@@ -70,8 +70,8 @@ const About = () => {
                 <Code2 size={24} />
               </div>
               <div>
-                <h3 className="text-white font-semibold text-xl mb-2">Software Engineering</h3>
-                <p className="text-slate-400 text-sm">Proficient in Python, C++, and integrating AI models into end-to-end web applications.</p>
+                <h3 className="text-white font-semibold text-xl mb-2">Full-Stack & REST APIs</h3>
+                <p className="text-slate-400 text-sm">Architecting responsive React interfaces and high-throughput asynchronous RESTful backends with FastAPI and Flask.</p>
               </div>
             </div>
           </motion.div>

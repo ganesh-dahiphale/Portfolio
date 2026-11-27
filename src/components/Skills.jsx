@@ -4,19 +4,19 @@ import { motion } from 'framer-motion';
 const skillsData = [
   {
     category: 'Languages',
-    skills: ['C++', 'Python', 'JavaScript', 'HTML/CSS']
+    skills: ['C++', 'Python', 'JavaScript', 'HTML/CSS', 'SQL']
   },
   {
-    category: 'Machine Learning',
-    skills: ['TensorFlow', 'PyTorch', 'Scikit-learn', 'Pandas', 'NumPy', 'OpenCV']
+    category: 'Frameworks & Libraries',
+    skills: ['React', 'FastAPI', 'Node.js', 'Express', 'Flask', 'OpenCV']
   },
   {
-    category: 'Frameworks & Tools',
-    skills: ['React', 'Node.js', 'Express', 'Flask', 'Git', 'Bootstrap']
+    category: 'Tools & Platforms',
+    skills: ['Git', 'GitHub', 'Docker', 'Linux', 'REST APIs']
   },
   {
-    category: 'Core Concepts',
-    skills: ['OOP', 'Data Structures & Algorithms', 'Machine Learning', 'Computer Vision']
+    category: 'Databases & Core Concepts',
+    skills: ['PostgreSQL', 'MongoDB', 'Data Structures & Algorithms', 'Object-Oriented Programming (OOP)']
   }
 ];
 

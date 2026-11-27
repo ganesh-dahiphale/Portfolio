@@ -37,7 +37,7 @@ const Hero = () => {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="text-3xl md:text-5xl lg:text-6xl font-bold text-slate-400 mb-6 tracking-tight"
           >
-            Machine Learning Engineer.
+            DevOps & Cloud Engineer.
           </motion.h2>
 
           <motion.p
@@ -46,8 +46,8 @@ const Hero = () => {
             transition={{ duration: 0.5, delay: 0.3 }}
             className="text-lg md:text-xl text-slate-400 max-w-2xl mb-10 leading-relaxed"
           >
-            Building AI-driven applications, scalable machine learning models, and efficient data pipelines. 
-            I specialize in developing intelligent systems that solve complex real-world problems.
+            Aspiring DevOps and Cloud Engineer with a strong foundation in Python, Git, and modern web development workflows. 
+            Experienced in architecting full-stack systems, building AI/ML inference pipelines, and engineering RESTful backend architectures with FastAPI and Flask.
           </motion.p>
 
           <motion.div
